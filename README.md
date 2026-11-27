@@ -2,7 +2,8 @@
 
 A 3D airplane model designed in Onshape by me . A cad of airplane with parts such as propeller , horizontal and vertical stabilizer, screw , plane body , wings , wheel etc which functions , the propeller can move also the wheel which takes this project at basic mechanical project .
 
-## Preview
+## Online Print hoster Link 
+https://makerworld.com/en/models/3650730-airplane-cad
 
 ## Preview
 
